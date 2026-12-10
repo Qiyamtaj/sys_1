@@ -1,0 +1,27 @@
+# Secrets and local settings
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# Data, uploads and backups (never commit personal data)
+media/
+DB_backups/
+*.sql
+*.backup*
+*.sqlite3
+celerybeat-schedule*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

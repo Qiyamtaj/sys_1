@@ -41,4 +41,28 @@ All secrets (Django secret key, database password) are loaded from environment v
 
 ## Screenshots
 
-_Coming soon._
+Shown with made-up demo data; no real volunteer information is used.
+
+**QR code check-in:** scanning a volunteer's code starts tracking their hours.
+
+![QR code check-in](docs/screenshots/qr-check-in.png)
+
+**Advanced search and export:** filter members and export selected records to Excel.
+
+![Advanced search and export](docs/screenshots/advanced-search.png)
+
+**Admin dashboard**
+
+![Admin dashboard](docs/screenshots/admin-dashboard.png)
+
+**Events calendar**
+
+![Events calendar](docs/screenshots/events-calendar.png)
+
+**Volunteer profile** with personal QR code
+
+![Volunteer profile](docs/screenshots/volunteer-profile.png)
+
+**Public homepage**
+
+![Homepage](docs/screenshots/homepage.png)
